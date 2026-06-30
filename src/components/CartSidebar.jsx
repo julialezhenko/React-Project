@@ -3,7 +3,7 @@ import { useCart } from "../context/CartContext.jsx";
 import { CloseIcon, PlusIcon, MinusIcon, TrashIcon } from "./icons/Icons.jsx";
 
 // регулярки валидации 
-const checkName = /^[А-Яа-яІіЇїЄєҐґ'’-]+(?: [А-Яа-яІіЇїЄєҐґ'’-]+)*$/u;
+const checkName = /^[A-Za-zА-Яа-яІіЇїЄєҐґ'’\-–-]+(?: [A-Za-zА-Яа-яІіЇїЄєҐґ'’\-–-]+)*$/u;
 const checkPhone = /^\+380\d{9}$/;
 const checkEmail = /^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i;
 
